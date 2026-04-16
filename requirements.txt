@@ -1,0 +1,15 @@
+torch
+transformers
+sentence-transformers
+easyocr
+scikit-learn
+hdbscan
+umap-learn
+matplotlib
+seaborn
+Pillow
+imagehash
+requests
+numpy
+tqdm
+opencv-python

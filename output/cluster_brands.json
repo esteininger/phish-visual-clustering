@@ -1,0 +1,101 @@
+{
+  "0": {
+    "top_brand": "unknown",
+    "purity": 1.0,
+    "votes": {
+      "unknown": 7
+    },
+    "size": 7
+  },
+  "1": {
+    "top_brand": "unknown",
+    "purity": 1.0,
+    "votes": {
+      "unknown": 8
+    },
+    "size": 61
+  },
+  "2": {
+    "top_brand": "unknown",
+    "purity": 0.875,
+    "votes": {
+      "unknown": 7,
+      "indonesian_gov": 1
+    },
+    "size": 20
+  },
+  "3": {
+    "top_brand": "unknown",
+    "purity": 1.0,
+    "votes": {
+      "unknown": 8
+    },
+    "size": 34
+  },
+  "4": {
+    "top_brand": "unknown",
+    "purity": 1.0,
+    "votes": {
+      "unknown": 8
+    },
+    "size": 27
+  },
+  "5": {
+    "top_brand": "unknown",
+    "purity": 1.0,
+    "votes": {
+      "unknown": 8
+    },
+    "size": 8
+  },
+  "6": {
+    "top_brand": "unknown",
+    "purity": 1.0,
+    "votes": {
+      "unknown": 7
+    },
+    "size": 7
+  },
+  "7": {
+    "top_brand": "unknown",
+    "purity": 1.0,
+    "votes": {
+      "unknown": 7
+    },
+    "size": 7
+  },
+  "8": {
+    "top_brand": "unknown",
+    "purity": 0.875,
+    "votes": {
+      "unknown": 7,
+      "microsoft": 1
+    },
+    "size": 9
+  },
+  "9": {
+    "top_brand": "unknown",
+    "purity": 0.875,
+    "votes": {
+      "unknown": 7,
+      "dhl": 1
+    },
+    "size": 99
+  },
+  "10": {
+    "top_brand": "bank_generic",
+    "purity": 1.0,
+    "votes": {
+      "bank_generic": 6
+    },
+    "size": 6
+  },
+  "11": {
+    "top_brand": "unknown",
+    "purity": 1.0,
+    "votes": {
+      "unknown": 5
+    },
+    "size": 5
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "cluster_stats": {
+    "9": {
+      "cluster_id": 9,
+      "size": 99,
+      "avg_intra_cosine_sim": 0.3299,
+      "top_domains": [
+        "meritiking1704.com",
+        "coretax.corpinternal.co",
+        "royaltoughenedglass.com",
+        "login.microsoftonline.com",
+        "mandirislot.link"
+      ],
+      "sample_scan_ids": [
+        "019d9812-f716-77f6-a98e-9a6c088b11cd",
+        "019d9812-0ffa-7061-a56f-245f536ce1e9",
+        "019d9812-6c8f-7289-8b5b-b0bda31a9266",
+        "019d9812-4260-70c6-aad8-127f55abe965",
+        "019d9812-49c6-7762-869b-1e7214b18f32"
+      ]
+    },
+    "1": {
+      "cluster_id": 1,
+      "size": 61,
+      "avg_intra_cosine_sim": 0.8261,
+      "top_domains": [
+        "grieving-coral-eqgv9amnog-9s49zi8pkr.edgeone.app",
+        "registered-crimson-s4ifosu61p-wwivrxc96b.edgeone.app",
+        "curly-fuchsia-mgtoirfmtn-xifs7ht1vy.edgeone.app",
+        "unhappy-beige-v5dpdjqyjg-2a2fhzgei1.edgeone.app",
+        "difficult-amaranth-x277pdtpj3-irprbki495.edgeone.app"
+      ],
+      "sample_scan_ids": [
+        "019d9813-3550-7561-9274-ff5f90e94ad7",
+        "019d9812-ef74-764f-b5a4-b0a68f1aa611",
+        "019d9812-1c7f-7168-94a2-9a7680392eab",
+        "019d9811-b5de-7061-8db3-471ca900f140",
+        "019d9811-31d4-7291-99f6-b2c670d9dc4a"
+      ]
+    },
+    "3": {
+      "cluster_id": 3,
+      "size": 34,
+      "avg_intra_cosine_sim": 0.9622,
+      "top_domains": [
+        "tsrupdate.jiwww.dcbaupdate.9update.987654update.8765432beta.wwwas.51-81-35-165.nip.io",
+        "wvutupdate.lkjihkjiupdate.adcbaupdate.987654update.8765432beta.wwwas.51-81-35-165.nip.io",
+        "tsrqtsupdate.gfelkjihgfedcbaupdate.987654update.8765432beta.wwwas.51-81-35-165.nip.io",
+        "vutsupdate.knmlkjidcbaupdate.9update.1update.10update.432beta.wwwas.51-81-35-165.nip.io",
+        "psrmlsrqpoupdate.gfedcbaupdate.987654update.8765432beta.wwwas.51-81-35-165.nip.io"
+      ],
+      "sample_scan_ids": [
+        "019d9811-ddce-7219-a5e6-89056002d29d",
+        "019d9811-169d-757d-b6e5-9e2fda1bce50",
+        "019d9810-dae2-7385-8f94-4f11b7d18b8d",
+        "019d9810-786c-7253-8f1d-846664f4939b",
+        "019d9810-6f3b-7208-bcbf-c521ae5b7c81"
+      ]
+    },
+    "4": {
+      "cluster_id": 4,
+      "size": 27,
+      "avg_intra_cosine_sim": 0.8022,
+      "top_domains": [
+        "manufaktura-controls.com",
+        "raw-apricot-pzryv7x9ru-ve8hgx74lf.edgeone.app",
+        "ruling-turquoise-nmfctaa6rk-hgo2354qbg.edgeone.app",
+        "mysterious-white-mzxyjw6w2d-b0mcz8mdn1.edgeone.app",
+        "indirect-yellow-bsfiwk5jfg-ko1xdzbybi.edgeone.app"
+      ],
+      "sample_scan_ids": [
+        "019d9812-c611-700f-960b-1774b8b5a812",
+        "019d9812-afcf-73ab-9e74-1c599a57ef0c",
+        "019d9812-5222-732c-9952-4022ec1e12a5",
+        "019d9811-e225-775f-a07a-8ac64e65b708",
+        "019d980f-4589-73c9-a1a7-a17cf5b2f523"
+      ]
+    },
+    "2": {
+      "cluster_id": 2,
+      "size": 20,
+      "avg_intra_cosine_sim": 0.7589,
+      "top_domains": [
+        "disdukcapilsangatta.org",
+        "sogamandiriteknik.com",
+        "rural-tomato-obv56usiux-qjbm3mpd04.edgeone.app",
+        "catetpajak.com",
+        "disdukcapiltegal.org"
+      ],
+      "sample_scan_ids": [
+        "019d9807-8f23-7522-a570-d8e6238195f8",
+        "019d9806-f00b-7229-9936-d8c9ae0f013f",
+        "019d9806-04e1-705a-881f-2f143855af4c",
+        "019d9805-459b-7772-a56d-441536371812",
+        "019d9804-b4c1-7799-9cb4-c7a65bfd0e83"
+      ]
+    },
+    "8": {
+      "cluster_id": 8,
+      "size": 9,
+      "avg_intra_cosine_sim": 0.8364,
+      "top_domains": [
+        "uupdate.mlkjmlkjidcbaupdate.9update.987update.update.432beta.wwwas.51-81-35-165.nip.io",
+        "login.microsoftonline.com",
+        "supdate.kjidcbaupdate.98update.87654update.8765432beta.wwwas.51-81-35-165.nip.io",
+        "vupdate.nupdate.fedcbahgfedcbaupdate.987654update.8765432beta.wwwas.51-81-35-165.nip.io",
+        "update.vuupdate.mlkjihgfelkjihgfedcbaupdate.987654update.8765432beta.wwwas.51-81-35-165.nip.io"
+      ],
+      "sample_scan_ids": [
+        "019d9809-9439-705f-89b1-69c305f66fc3",
+        "019d9807-969c-70e1-816f-67ac3e4e1389",
+        "019d9807-44fc-719f-8995-909ea1764a02",
+        "019d9804-ad4e-72fb-81c8-930668b9cecf",
+        "019d9804-a5c0-73b0-be2a-1bf19847068b"
+      ]
+    },
+    "5": {
+      "cluster_id": 5,
+      "size": 8,
+      "avg_intra_cosine_sim": 0.5794,
+      "top_domains": [
+        "yourforname.one",
+        "cqizvybx.bhmsbp.cn",
+        "lengthy-brown-iyupmn5trm-kcz4ggey41.edgeone.app",
+        "update.update.autodiscover.eastbayfrontliving.ca",
+        "autodiscover.eastbayfrontliving.ca"
+      ],
+      "sample_scan_ids": [
+        "019d9810-0b40-7463-99b0-238c4db774f4",
+        "019d980f-4a09-727e-b784-518f2bb9614a",
+        "019d9805-1532-7062-95fb-13ae59837642",
+        "019d97fa-4e4b-74f7-8f45-643585bddeb6",
+        "019d97f5-73b2-729e-ae3a-f67f76f8b733"
+      ]
+    },
+    "0": {
+      "cluster_id": 0,
+      "size": 7,
+      "avg_intra_cosine_sim": 0.9916,
+      "top_domains": [
+        "carolinacrestsolutions.com",
+        "booking.xandersolutions.io",
+        "bertgarciainsuranceagency.com",
+        "skylinegbl.com",
+        "uniformeseciacampinas.com.br"
+      ],
+      "sample_scan_ids": [
+        "019d980e-79cc-779f-83dd-e5a4332d3e3f",
+        "019d980e-3645-766b-9674-e34ee0872165",
+        "019d980e-25ca-700c-be80-cc6027bd2083",
+        "019d980c-e164-72bb-8840-257af311956a",
+        "019d9805-1b38-746b-9dd7-9f3508d7a861"
+      ]
+    },
+    "7": {
+      "cluster_id": 7,
+      "size": 7,
+      "avg_intra_cosine_sim": 0.5891,
+      "top_domains": [
+        "minimum-apricot-khnnfpmte7-n3hzwookbr.edgeone.app",
+        "ambar-8ppitp2ov4.edgeone.app",
+        "ambarpesyllabus-wjb3z3yz0j.edgeone.app",
+        "indirect-yellow-bsfiwk5jfg-5ca22r1mjb.edgeone.app",
+        "dszcode-kd2d6uo9j7.edgeone.app"
+      ],
+      "sample_scan_ids": [
+        "019d980c-ada1-721b-b019-fa220584774b",
+        "019d980c-9093-76ae-a374-511d21c68819",
+        "019d9809-00eb-704a-a7b8-a35e8ec76506",
+        "019d9807-4df2-70e7-9fda-758923db779e",
+        "019d97fd-7819-7673-b411-40a00e8b5482"
+      ]
+    },
+    "6": {
+      "cluster_id": 6,
+      "size": 7,
+      "avg_intra_cosine_sim": 0.7971,
+      "top_domains": [
+        "jif2cx.net",
+        "isaibonline.info",
+        "hipmikotamedan.com",
+        "xpressbuy247.top",
+        "raffinatoliving.co.za"
+      ],
+      "sample_scan_ids": [
+        "019d9802-7b2d-705e-8c27-da4d88775b89",
+        "019d97fd-ff38-702e-8fb5-e28265c8b8fb",
+        "019d97fd-b1ed-738b-be7f-206d760e360d",
+        "019d97f8-34b7-758e-85ea-cd9bc743d69d",
+        "019d97f8-10b8-76c9-a5de-828051e259b9"
+      ]
+    },
+    "10": {
+      "cluster_id": 10,
+      "size": 6,
+      "avg_intra_cosine_sim": 0.9257,
+      "top_domains": [
+        "unstoppabledomains.com"
+      ],
+      "sample_scan_ids": [
+        "019d9811-31f7-77ae-808d-2f4cf693bdc7",
+        "019d9810-80d9-7425-95e6-01925e9ffa2a",
+        "019d980e-f264-711d-be67-0bc79eb8534a",
+        "019d980c-d19a-740e-a0e7-1db15f4b795e",
+        "019d9801-fbe4-72cd-a06c-ba7f690f9421"
+      ]
+    },
+    "11": {
+      "cluster_id": 11,
+      "size": 5,
+      "avg_intra_cosine_sim": 0.7249,
+      "top_domains": [
+        "prizechamps.com",
+        "ucpp.world",
+        "livingsaviorfromglory.org"
+      ],
+      "sample_scan_ids": [
+        "019d9809-e892-735c-b4f8-81ed8f385a8a",
+        "019d9809-a9bf-73ad-b6d2-7d9ab7f2f76c",
+        "019d9809-b623-72c2-85ba-6b317f325728",
+        "019d9809-b009-70e7-85ae-6c68676d5ad3",
+        "019d97f3-67be-709e-a90c-975df3ce69e6"
+      ]
+    }
+  },
+  "phash_baseline": {
+    "n_clusters": 21,
+    "n_noise": 41
+  },
+  "method_comparison": {
+    "common_samples": 291,
+    "our_clustered": 290,
+    "phash_clustered": 250,
+    "our_same_pairs": 7935,
+    "phash_same_pairs": 4796,
+    "both_agree_pairs": 3000,
+    "our_method_unique_pairs": 4935,
+    "phash_unique_pairs": 1796,
+    "our_recall_vs_phash": 0.6255,
+    "phash_recall_vs_ours": 0.3781
+  }
+}
